@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d" font-family="Ubuntu, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How the Linux laptop migration kit works</title>
+<desc id="d">You run the kit on the old laptop. It copies files, tools, settings, Wi-Fi networks, printers and scheduled jobs over a network cable to the new laptop. The new laptop downloads its apps from the internet over Wi-Fi. At the end both laptops are compared and a report is written.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a5fb4"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#26a269"/></marker>
+</defs>
+<rect width="1200" height="760" rx="18" fill="#f6f5f4"/>
+<text x="600" y="52" text-anchor="middle" font-size="30" font-weight="700" fill="#241f31">How it works</text>
+
+<rect x="840" y="84" width="300" height="74" rx="37" fill="#e3f4ec" stroke="#26a269" stroke-width="2"/>
+<text x="990" y="116" text-anchor="middle" font-size="19" font-weight="700" fill="#1b6b46">Internet</text>
+<text x="990" y="141" text-anchor="middle" font-size="16" fill="#1b6b46">app stores and Ubuntu packages</text>
+<path d="M990 158V218" stroke="#26a269" stroke-width="4" fill="none" marker-end="url(#g)"/>
+<text x="1004" y="194" font-size="16" fill="#1b6b46">apps, over Wi-Fi</text>
+
+<rect x="60" y="222" width="340" height="250" rx="14" fill="#3d3846"/>
+<rect x="74" y="236" width="312" height="222" rx="5" fill="#2c001e"/>
+<path d="M44 472H416L432 494H28z" fill="#9a9996"/>
+<text x="230" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">OLD laptop</text>
+<text x="230" y="298" text-anchor="middle" font-size="16" fill="#e0d5dd">you run the kit here</text>
+<rect x="92" y="316" width="276" height="42" rx="6" fill="#000"/>
+<text x="106" y="343" font-size="16" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" fill="#fff"><tspan fill="#8ae234">$</tspan> laptop-migrate</text>
+<text x="230" y="390" text-anchor="middle" font-size="16" fill="#fff">answer a few questions,</text>
+<text x="230" y="412" text-anchor="middle" font-size="16" fill="#fff">then it runs to the end</text>
+<text x="230" y="442" text-anchor="middle" font-size="16" font-weight="700" fill="#8ae234">nothing is deleted here</text>
+
+<rect x="800" y="222" width="340" height="250" rx="14" fill="#3d3846"/>
+<rect x="814" y="236" width="312" height="222" rx="5" fill="#77216f"/>
+<path d="M784 472H1156L1172 494H768z" fill="#9a9996"/>
+<text x="970" y="272" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">NEW laptop</text>
+<text x="970" y="298" text-anchor="middle" font-size="16" fill="#f0dcee">switched on and logged out</text>
+<g font-size="17" fill="#fff">
+<text x="846" y="340">✓ your files</text><text x="846" y="372">✓ your apps</text><text x="846" y="404">✓ your settings</text>
+<text x="990" y="340">✓ Wi-Fi, VPN</text><text x="990" y="372">✓ printers</text><text x="990" y="404">✓ jobs</text>
+</g>
+<text x="970" y="442" text-anchor="middle" font-size="16" font-weight="700" fill="#ffd9a0">replaced files are kept as a copy</text>
+
+<path d="M424 350H776" stroke="#1a5fb4" stroke-width="10" fill="none" marker-end="url(#a)"/>
+<text x="600" y="246" text-anchor="middle" font-size="18" font-weight="700" fill="#1a5fb4">network cable</text>
+<text x="600" y="272" text-anchor="middle" font-size="16" fill="#241f31">files, tools, settings</text>
+<text x="600" y="294" text-anchor="middle" font-size="16" fill="#241f31">saved Wi-Fi and VPN</text>
+<text x="600" y="316" text-anchor="middle" font-size="16" fill="#241f31">printers, scheduled jobs</text>
+<text x="600" y="398" text-anchor="middle" font-size="16" fill="#5e5c64">encrypted (SSH)</text>
+<text x="600" y="420" text-anchor="middle" font-size="16" fill="#5e5c64">your login passwords are never saved</text>
+
+<text x="60" y="552" font-size="20" font-weight="700" fill="#241f31">What one run does, in order</text>
+<g text-anchor="middle">
+<g fill="#fff" stroke="#c0bfbc" stroke-width="2">
+<rect x="60" y="576" width="142" height="128" rx="12"/><rect x="216" y="576" width="142" height="128" rx="12"/><rect x="372" y="576" width="142" height="128" rx="12"/><rect x="528" y="576" width="142" height="128" rx="12"/><rect x="684" y="576" width="142" height="128" rx="12"/><rect x="840" y="576" width="142" height="128" rx="12"/><rect x="996" y="576" width="144" height="128" rx="12"/>
+</g>
+<g fill="#e95420"><circle cx="131" cy="602" r="15"/><circle cx="287" cy="602" r="15"/><circle cx="443" cy="602" r="15"/><circle cx="599" cy="602" r="15"/><circle cx="755" cy="602" r="15"/><circle cx="911" cy="602" r="15"/><circle cx="1068" cy="602" r="15"/></g>
+<g font-size="16" font-weight="700" fill="#fff"><text x="131" y="608">1</text><text x="287" y="608">2</text><text x="443" y="608">3</text><text x="599" y="608">4</text><text x="755" y="608">5</text><text x="911" y="608">6</text><text x="1068" y="608">7</text></g>
+<g font-size="18" font-weight="700" fill="#241f31"><text x="131" y="643">Check</text><text x="287" y="643">Copy</text><text x="443" y="643">Connect</text><text x="599" y="643">Install</text><text x="755" y="643">Compare</text><text x="911" y="643">Restart</text><text x="1068" y="643">Report</text></g>
+<g font-size="14.5" fill="#5e5c64">
+<text x="131" y="667">same Ubuntu,</text><text x="131" y="686">enough space</text>
+<text x="287" y="667">files and</text><text x="287" y="686">tools</text>
+<text x="443" y="667">new laptop</text><text x="443" y="686">joins Wi-Fi</text>
+<text x="599" y="667">apps, printers,</text><text x="599" y="686">settings</text>
+<text x="755" y="667">both laptops,</text><text x="755" y="686">then move jobs</text>
+<text x="911" y="667">new laptop,</text><text x="911" y="686">if you agree</text>
+<text x="1068" y="667">what moved and</text><text x="1068" y="686">what is left</text>
+</g></g>
+<text x="600" y="736" text-anchor="middle" font-size="16" fill="#241f31">Stopped halfway? Run the same command again: it continues where it stopped.</text>
+</svg>

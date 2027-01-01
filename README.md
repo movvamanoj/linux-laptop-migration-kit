@@ -6,6 +6,14 @@ It never deletes anything on either laptop, and it can be run again at any time.
 
 Author: Movva Manoj Kumar <movvamanoj97@gmail.com>
 
+![Diagram: the kit runs on the old laptop and copies files, tools, settings, Wi-Fi networks, printers and scheduled jobs over a network cable to the new laptop, which downloads its apps over Wi-Fi](images/how-it-works.svg)
+
+## See it work
+
+![Animation: preparing the new laptop, connecting the cable, installing the kit on the old laptop, finding the new laptop, answering the questions, copying, and the finished new laptop](images/demo.gif)
+
+The same steps are written out under [Install](#install-old-laptop) and [Use](#use), ready to copy.
+
 ## What you need
 
 - Two laptops with the **same Ubuntu version** and the **same username**
