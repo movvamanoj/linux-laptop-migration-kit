@@ -12,9 +12,25 @@ Author: Movva Manoj Kumar <movvamanoj97@gmail.com>
 - A network cable between them, or a shared network
 - The passwords of both laptops
 
-## Download and check
+## Install (old laptop)
 
-Get these files from the **Releases** page and keep them in one folder:
+Run these three lines once. They add the author's signed package source and install the program.
+
+```bash
+sudo wget -P /etc/apt/sources.list.d https://movvamanoj.github.io/linux-laptop-migration-kit/linux-laptop-migration-kit.sources
+sudo apt update
+sudo apt install linux-laptop-migration-kit
+```
+
+Ubuntu checks the author's signature by itself, and new versions arrive with your normal Ubuntu updates.
+Works on Ubuntu 22.04 and newer.
+
+Version 1.1 is an early release: it passed its full automated test, but has not yet been used for a move
+between two real laptops. Keep the old laptop unchanged until you have checked the new one.
+
+### Download the file instead
+
+To install without adding the repository, get these files from the **Releases** page and keep them in one folder:
 `linux-laptop-migration-kit_1.1_all.deb`, `SHA256SUMS`, `SHA256SUMS.asc` and `author-key.asc`.
 
 ```bash
@@ -32,7 +48,7 @@ A8EC 4A34 296A 1503 93F8  5097 8164 61F4 9C3B 5606
 
 If anything differs, do not install the file.
 
-## Install (old laptop)
+Then install it:
 
 ```bash
 sudo apt install ./linux-laptop-migration-kit_1.1_all.deb
@@ -67,6 +83,7 @@ More help: `laptop-migrate --help` and `man laptop-migrate`. The full guide is i
 
 ```bash
 sudo apt remove linux-laptop-migration-kit
+sudo rm /etc/apt/sources.list.d/linux-laptop-migration-kit.sources
 ```
 
 ## Terms of use
