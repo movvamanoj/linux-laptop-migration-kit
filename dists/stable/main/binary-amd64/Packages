@@ -1,20 +1,20 @@
 Package: linux-laptop-migration-kit
 Architecture: all
-Version: 1.1
+Version: 1.0.1
 Priority: optional
 Section: utils
 Maintainer: Movva Manoj Kumar <movvamanoj97@gmail.com>
-Installed-Size: 152
-Depends: bash (>= 5.0), rsync, openssh-client, sudo, apt
-Recommends: network-manager, dconf-cli, curl
+Installed-Size: 268
+Depends: bash (>= 5.0), rsync, openssh-client, sudo, apt, iproute2, iputils-ping, python3
+Recommends: network-manager, dnsmasq-base, dconf-cli, curl
 Conflicts: laptop-migration-kit
 Replaces: laptop-migration-kit
-Filename: pool/main/linux-laptop-migration-kit/linux-laptop-migration-kit_1.1_all.deb
-Size: 32036
-MD5sum: 4958e60a1352bc118728f38305ed037e
-SHA1: 0886d83dbe760c57f9ca4107e0d26cc3bf66fe89
-SHA256: e84a2caa63c3faa879421df599ffd19b4ea830365c36e7a6e79caf7b1f776acb
-SHA512: d9db58456ab2fce3a2aa2a3d026539609029f499dd6051cc127a86102858d79545c16ecd924df11a116a8c2c61ed6e6ccd61162851ac6351ab1aa6001f311972
+Filename: pool/main/linux-laptop-migration-kit/linux-laptop-migration-kit_1.0.1_all.deb
+Size: 65496
+MD5sum: c28278874eaf7596b95cc7cacf0943fc
+SHA1: 3d039c5a5f2be1a8e4838e64dd06dd714841c2b7
+SHA256: 3e379ecae395cbc52a6e947fa3d69998e2b8353365e254acf7269b597685f434
+SHA512: adec52da26c0b12937bcf873f0ab5acffdcc710da5bc24117af8432b2b4de64c55088dce151b0f02885b2d3489c42d5327b8aa2d7efcaca37d14fa7d1a467bd5
 Description: Move a user's work from an old Linux (Ubuntu) laptop to a new one
  For Linux laptops running Ubuntu. Both laptops need the same Ubuntu version.
  .
