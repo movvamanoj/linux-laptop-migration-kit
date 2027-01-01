@@ -1,0 +1,45 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64 i386
+Codename: stable
+Components: main
+Date: Fri, 01 Jan 2027 06:48:58 +0000
+Label: linux-laptop-migration-kit
+Origin: Movva Manoj Kumar
+Suite: stable
+MD5Sum:
+ 46c882f9b1b64cff7d872ecfe1f44341             1202 main/binary-amd64/Packages
+ 13fec7b332086628af1248ae4c3c9646              747 main/binary-amd64/Packages.gz
+ 46c882f9b1b64cff7d872ecfe1f44341             1202 main/binary-arm64/Packages
+ 13fec7b332086628af1248ae4c3c9646              747 main/binary-arm64/Packages.gz
+ 46c882f9b1b64cff7d872ecfe1f44341             1202 main/binary-i386/Packages
+ 13fec7b332086628af1248ae4c3c9646              747 main/binary-i386/Packages.gz
+SHA1:
+ 654f2164f3569dff9f24c7b83fb4e02d0724024e             1202 main/binary-amd64/Packages
+ fdcbda2f5297351d93f95f28da81229801ce5cec              747 main/binary-amd64/Packages.gz
+ 654f2164f3569dff9f24c7b83fb4e02d0724024e             1202 main/binary-arm64/Packages
+ fdcbda2f5297351d93f95f28da81229801ce5cec              747 main/binary-arm64/Packages.gz
+ 654f2164f3569dff9f24c7b83fb4e02d0724024e             1202 main/binary-i386/Packages
+ fdcbda2f5297351d93f95f28da81229801ce5cec              747 main/binary-i386/Packages.gz
+SHA256:
+ 7ce14cf4beb3a9641ec4690800d822c612d5af712937d6b23371962954f87813             1202 main/binary-amd64/Packages
+ c788ebfdb1f8a4a98f6c926008e2f5e55b6d8520bc1c5517376545286ab6e0a4              747 main/binary-amd64/Packages.gz
+ 7ce14cf4beb3a9641ec4690800d822c612d5af712937d6b23371962954f87813             1202 main/binary-arm64/Packages
+ c788ebfdb1f8a4a98f6c926008e2f5e55b6d8520bc1c5517376545286ab6e0a4              747 main/binary-arm64/Packages.gz
+ 7ce14cf4beb3a9641ec4690800d822c612d5af712937d6b23371962954f87813             1202 main/binary-i386/Packages
+ c788ebfdb1f8a4a98f6c926008e2f5e55b6d8520bc1c5517376545286ab6e0a4              747 main/binary-i386/Packages.gz
+SHA512:
+ d5e27a1247b556b08a4e205e747cae1a82f30fe350617a1d49904c472a3a2fce48c01ab9443010537fdb549c50b50b06406670a6ea0adf29ae83292482804f2e             1202 main/binary-amd64/Packages
+ 20146a9d704afd9b9c1dfbf961b7bbe0870c701d856329fcc6b3a417f5f4ac37e72e1b19e664ed1642ec5e9ddb4ad48fcb631dfae34555e8d88ec7fabdf7f8c0              747 main/binary-amd64/Packages.gz
+ d5e27a1247b556b08a4e205e747cae1a82f30fe350617a1d49904c472a3a2fce48c01ab9443010537fdb549c50b50b06406670a6ea0adf29ae83292482804f2e             1202 main/binary-arm64/Packages
+ 20146a9d704afd9b9c1dfbf961b7bbe0870c701d856329fcc6b3a417f5f4ac37e72e1b19e664ed1642ec5e9ddb4ad48fcb631dfae34555e8d88ec7fabdf7f8c0              747 main/binary-arm64/Packages.gz
+ d5e27a1247b556b08a4e205e747cae1a82f30fe350617a1d49904c472a3a2fce48c01ab9443010537fdb549c50b50b06406670a6ea0adf29ae83292482804f2e             1202 main/binary-i386/Packages
+ 20146a9d704afd9b9c1dfbf961b7bbe0870c701d856329fcc6b3a417f5f4ac37e72e1b19e664ed1642ec5e9ddb4ad48fcb631dfae34555e8d88ec7fabdf7f8c0              747 main/binary-i386/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSo7Eo0KWoVA5P4UJeBZGH0nDtWBgUCazdMWgAKCRCBZGH0nDtW
+BqTyAQCuAn/WkwilTgpjqNqKLNuFAsZPTxq8oSVY+Fd834ndCQEA1DSuqorz8FnX
+mvpmAkuohdq2EwyV/z6orzOKsvofSwE=
+=MH+X
+-----END PGP SIGNATURE-----
