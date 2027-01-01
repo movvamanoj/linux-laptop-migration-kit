@@ -1,0 +1,76 @@
+# Linux laptop migration kit
+
+Moves your work from an old Ubuntu laptop to a new one: files, apps, tools, settings, saved Wi-Fi networks,
+printers and scheduled jobs. You start it on the old laptop and it works through to the end.
+It never deletes anything on either laptop, and it can be run again at any time.
+
+Author: Movva Manoj Kumar <movvamanoj97@gmail.com>
+
+## What you need
+
+- Two laptops with the **same Ubuntu version** and the **same username**
+- A network cable between them, or a shared network
+- The passwords of both laptops
+
+## Download and check
+
+Get these files from the **Releases** page and keep them in one folder:
+`linux-laptop-migration-kit_1.1_all.deb`, `SHA256SUMS`, `SHA256SUMS.asc` and `author-key.asc`.
+
+```bash
+gpg --import author-key.asc
+gpg --verify SHA256SUMS.asc SHA256SUMS
+sha256sum -c SHA256SUMS
+```
+
+The second command must say `Good signature`, and the last one must say `OK`. A warning that the key is not
+certified is normal: it means you have not marked the key as trusted yourself. Compare the fingerprint it shows with this one:
+
+```
+A8EC 4A34 296A 1503 93F8  5097 8164 61F4 9C3B 5606
+```
+
+If anything differs, do not install the file.
+
+## Install (old laptop)
+
+```bash
+sudo apt install ./linux-laptop-migration-kit_1.1_all.deb
+```
+
+## Use
+
+1. **New laptop:** run the line below, then log out of the desktop and leave the laptop on.
+   ```bash
+   sudo apt update && sudo apt install -y openssh-server rsync curl
+   ```
+2. **Old laptop:** connect the cable and find the new laptop's address.
+   ```bash
+   laptop-migrate --setup-cable
+   ```
+3. **Old laptop:** see what would move. This changes nothing. Use the address from step 2.
+   ```bash
+   laptop-migrate --ip 10.42.0.194 --check
+   ```
+4. **Old laptop:** close your apps and run the move.
+   ```bash
+   laptop-migrate --ip 10.42.0.194
+   ```
+
+If it stops for any reason, run the same command again. It continues where it stopped.
+Keep the old laptop unchanged for at least a week after the move.
+
+More help: `laptop-migrate --help` and `man laptop-migrate`. The full guide is installed at
+`/usr/share/doc/linux-laptop-migration-kit/README.md`.
+
+## Remove
+
+```bash
+sudo apt remove linux-laptop-migration-kit
+```
+
+## Terms of use
+
+Copyright (C) 2026 Movva Manoj Kumar. All rights reserved. Free to install, use and pass on unchanged.
+Changing it, or removing the author's name, is not permitted without the author's written permission.
+It comes without warranty. See `LICENSE`.
